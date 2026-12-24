@@ -163,7 +163,7 @@ that do are the number of ressorts and states.
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/tagesschau-cli/blob/main/LICENSING.md)).
 Data: the news texts, images, audio and video are journalistic works under copyright of
 ARD-aktuell / NDR, the ARD broadcasters (BR, hr, MDR, NDR, Radio Bremen, rbb, SR, SWR, WDR) and
